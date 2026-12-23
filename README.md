@@ -1,6 +1,6 @@
 # DailyManna landing page
 
-Static single-page landing for the [DailyManna Telegram bot](https://t.me/DailyMannaBot).
+Static single-page landing for the [DailyManna Telegram bot](https://t.me/DManna_bot).
 
 Live: https://mish-nv93.github.io/
 
