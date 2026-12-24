@@ -104,7 +104,7 @@
           "name": "Is DailyManna free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Reading the Verse of the Day and the full KJV Bible, daily quests, streaks, three quizzes a day and the leaderboard are free forever. An optional Premium upgrade with Telegram Stars unlocks unlimited quizzes and 2× XP."
+            "text": "Yes. Reading the Verse of the Day and the full KJV Bible, daily quests, streaks, three quizzes a day and the leaderboard are free to use. An optional Premium upgrade with Telegram Stars unlocks unlimited quizzes and 2× XP."
           }
         },
         {
@@ -128,7 +128,7 @@
           "name": "How do the Bible quizzes work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "There are 91,660 questions generated from every verse of the KJV: fill in the missing word and “which book is this from?”. Questions served to you are remembered so they never repeat. You get three free quizzes per day; Premium makes them unlimited."
+            "text": "There are 91,660 questions generated from every verse of the KJV: fill in the missing word and “which book is this from?”. Questions served to you are remembered and skipped so the same question does not keep coming back. You get three free quizzes per day; Premium makes them unlimited."
           }
         },
         {
@@ -157,10 +157,26 @@
         },
         {
           "@type": "Question",
+          "name": "Is DailyManna suitable for children?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DailyManna is intended for people aged 13 and over. If you are under 18, you may buy Premium only with permission from a parent or legal guardian. We do not knowingly collect data from children under 13; contact @DManna_bot if you believe a child has used the bot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who appears on the leaderboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only players who choose to join it. The leaderboard is opt-in: you send the nickname you want to appear under, and only that nickname is shown. Your Telegram name, username and user ID are never displayed there. You can hide yourself at any time."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What data does the bot store?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Basic Telegram profile data, your game progress and payment records needed to run the bot. See the Privacy Policy for details."
+            "text": "Only the minimum needed to run the bot: your Telegram user ID, chosen nickname, game progress, selected time zone, first-entry source, payment records and recent usage events. We do not store your Telegram name, username, language code or group membership. The public leaderboard is opt-in and shows only your chosen nickname. See the Privacy Policy and Terms of Service for details."
           }
         }
       ]
@@ -298,7 +314,7 @@ h2 {
   font-size: clamp(1.85rem, 4vw, 2.7rem);
 }
 
-/* Russian headlines are longer — keep the hero compact. */
+/* Longer headlines — keep the hero compact. */
 :lang(ru) h1 {
   font-size: clamp(2.2rem, 4.8vw, 3.45rem);
 }
@@ -1839,7 +1855,7 @@ p:last-child {
         <div class="quiz-copy">
           <span class="eyebrow">Bible quiz</span>
           <h2>Learn Scripture by playing</h2>
-          <p class="lead">DailyManna generates 91,660 questions from every verse of the King James Version: fill in the missing word or guess which book a verse comes from. Questions served to you are remembered, so they never repeat.</p>
+          <p class="lead">DailyManna generates 91,660 questions from every verse of the King James Version: fill in the missing word or guess which book a verse comes from. Questions served to you are remembered and skipped so the same question does not keep coming back.</p>
           <p class="lead">Three quizzes a day are free. Premium unlocks unlimited quizzes and doubles your XP.</p>
           <a class="btn btn-primary" href="https://t.me/DManna_bot?start=src_landing_quiz_en">Try a quiz in Telegram</a>
         </div>
@@ -1865,11 +1881,11 @@ p:last-child {
         <div class="section-head">
           <span class="eyebrow">Pricing</span>
           <h2>Free to read. Premium if you want to go faster.</h2>
-          <p>All Bible reading and core features are free forever. Premium is an optional upgrade paid with Telegram Stars — no subscription and no auto-renewal.</p>
+          <p>All Bible reading and core features are free to use. Premium is an optional upgrade paid with Telegram Stars — no subscription and no auto-renewal.</p>
         </div>
         <div class="pricing">
           <article class="price-card">
-            <span class="price-tag">Free forever</span>
+            <span class="price-tag">Free plan</span>
             <h3>DailyManna</h3>
             <p class="price">Free</p>
             <p class="price-desc">Everything you need for a daily Bible habit.</p>
@@ -1931,7 +1947,7 @@ p:last-child {
           </details>
           <details>
             <summary>Is DailyManna free?</summary>
-            <p>Yes. Reading the Verse of the Day and the full KJV Bible, daily quests, streaks, three quizzes a day and the leaderboard are free forever. An optional Premium upgrade with Telegram Stars unlocks unlimited quizzes and 2× XP.</p>
+            <p>Yes. Reading the Verse of the Day and the full KJV Bible, daily quests, streaks, three quizzes a day and the leaderboard are free to use. An optional Premium upgrade with Telegram Stars unlocks unlimited quizzes and 2× XP.</p>
           </details>
           <details>
             <summary>Which Bible translation does the bot use?</summary>
@@ -1943,7 +1959,7 @@ p:last-child {
           </details>
           <details>
             <summary>How do the Bible quizzes work?</summary>
-            <p>There are 91,660 questions generated from every verse of the KJV: fill in the missing word and “which book is this from?”. Questions served to you are remembered so they never repeat. You get three free quizzes per day; Premium makes them unlimited.</p>
+            <p>There are 91,660 questions generated from every verse of the KJV: fill in the missing word and “which book is this from?”. Questions served to you are remembered and skipped so the same question does not keep coming back. You get three free quizzes per day; Premium makes them unlimited.</p>
           </details>
           <details>
             <summary>Can I use DailyManna in a group?</summary>
@@ -1958,8 +1974,16 @@ p:last-child {
             <p>The bot interface, the KJV Bible text and this website are in English.</p>
           </details>
           <details>
+            <summary>Is DailyManna suitable for children?</summary>
+            <p>DailyManna is intended for people aged 13 and over. If you are under 18, you may buy Premium only with permission from a parent or legal guardian. We do not knowingly collect data from children under 13; contact <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a> if you believe a child has used the bot.</p>
+          </details>
+          <details>
+            <summary>Who appears on the leaderboard?</summary>
+            <p>Only players who choose to join it. The leaderboard is opt-in: you send the nickname you want to appear under, and only that nickname is shown. Your Telegram name, username and user ID are never displayed there. You can hide yourself at any time.</p>
+          </details>
+          <details>
             <summary>What data does the bot store?</summary>
-            <p>Basic Telegram profile data, your game progress and payment records needed to run the bot. See the <a href="#privacy">Privacy Policy</a> for details.</p>
+            <p>Only the minimum needed to run the bot: your Telegram user ID, chosen nickname, game progress, selected time zone, first-entry source, payment records and recent usage events. We do not store your Telegram name, username, language code or group membership. The public leaderboard is opt-in and shows only your chosen nickname. See the <a href="#privacy">Privacy Policy</a> and <a href="#terms">Terms of Service</a> for details, or use /delete_me in the bot to delete your data.</p>
           </details>
         </div>
       </div>
@@ -1992,64 +2016,136 @@ p:last-child {
         <nav class="footer-nav" aria-label="Footer navigation">
           <a href="#features">Features</a>
           <a href="#verse">Verse of the Day</a>
+          <a href="#terms">Terms of Service</a>
           <a href="#privacy">Privacy Policy</a>
           <a href="https://t.me/DManna_bot" rel="noopener">Telegram bot</a>
         </nav>
       </div>
 
+      <details class="privacy-details" id="terms">
+        <summary>Terms of Service &amp; Offer</summary>
+        <div class="privacy-body">
+          <p class="updated">Last updated: December 24, 2026</p>
+          <p>These Terms of Service and Offer (“Terms”) govern your use of the DailyManna Telegram bot and the website at <code>mish-nv93.github.io</code> (together, the “Service”). This document is a public offer to conclude a contract and applies to all users of the Service.</p>
+          <p><strong>Operator:</strong> DailyManna project (“we”, “us”, “Operator”). Contact: <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a>.</p>
+
+          <h3>1. Eligibility and age policy</h3>
+          <ul>
+            <li>The Service is intended for people aged <strong>13 or older</strong>. If you are younger than 13 (or the minimum age required in your country), do not use the Service.</li>
+            <li>If you are under 18 (or the age of majority in your country), you may purchase paid features only with the consent and supervision of a parent or legal guardian.</li>
+            <li>We do not knowingly collect personal data from children under 13. If you believe a child under 13 has used the Service, contact us and we will delete the relevant data.</li>
+          </ul>
+
+          <h3>2. Acceptance of the Terms</h3>
+          <p>By tapping “I am 13+ · Accept” in the bot or otherwise starting to use the Service, you confirm that you are at least 13 years old and agree to these Terms and the Privacy Policy. If you do not agree, do not use the Service. Acceptance in electronic form is valid; the contract is concluded when you accept these Terms or pay for a paid feature.</p>
+
+          <h3>3. The Service</h3>
+          <p>DailyManna is a free Bible-reading and quiz bot based on the King James Version (public domain). Free features include the Verse of the Day, Bible reading, streaks, daily quests, a limited number of quizzes per day, achievements and an opt-in leaderboard. The Service is provided for educational and devotional purposes. It is not a religious organization, does not provide religious authority or professional advice, and is not affiliated with Telegram.</p>
+
+          <h3>4. Premium, prices and payment (Offer)</h3>
+          <p>This section is the offer to conclude a contract for paid digital features. The current products and prices are shown in the bot before payment: Premium for 30 days — 150 Telegram Stars; Premium for 90 days — 350 Telegram Stars; one streak freeze — 25 Telegram Stars. Prices are stated in Telegram Stars and may change for future purchases.</p>
+          <ul>
+            <li>Payment is processed by Telegram using Telegram Stars. We never receive or store your card or bank details.</li>
+            <li>Paid features are activated after Telegram confirms the payment. Paid features do not renew automatically; you pay only when you choose to buy.</li>
+            <li>“Premium” is a DailyManna feature and not a Telegram product or Telegram Premium. We are not affiliated with Telegram.</li>
+            <li>Paid features are unavailable to users under 18 without the consent of a parent or legal guardian.</li>
+          </ul>
+
+          <h3>5. Refunds and consumer rights</h3>
+          <p>If a paid feature is not provided, does not work as described, or is lost because of our error and we cannot restore it, contact <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a>. We will restore the feature or make a refund through Telegram Stars where technically possible. By purchasing a paid feature, you request immediate access to digital content and agree that it is activated immediately. Nothing in these Terms limits any mandatory consumer rights available to you under the law of your country of residence.</p>
+
+          <h3>6. Virtual items and progression</h3>
+          <p>XP, levels, streaks, streak freezes, achievements, rankings, Premium status and other virtual items have no monetary value, cannot be exchanged for cash, and cannot be transferred to another account. We may adjust game mechanics, rewards or limits to fix bugs, prevent abuse or keep the game fair. Paid Premium periods are not reduced retroactively except where required by law or with your consent.</p>
+
+          <h3>7. Acceptable use</h3>
+          <p>You agree not to: use the Service for unlawful purposes; post illegal, hateful, threatening, harassing or abusive content; impersonate others; spam or send unsolicited messages; scrape, reverse-engineer, overload or disrupt the Service; bypass quiz limits or payment mechanisms; infringe the rights of others. We may suspend or terminate access, or remove content, if you violate these Terms or applicable law. Resetting or terminating progress for a violation does not create a right to a refund except where required by law.</p>
+
+          <h3>8. Community group and user content</h3>
+          <p>Our Telegram group is an additional community space governed by Telegram’s rules and our moderation rules. You are responsible for the content you post. Do not post other people’s personal data, illegal content, advertising without permission, or content that violates these Terms. We may moderate, hide or remove posts and restrict participation in the group. Do not treat the group as an official religious organization or as a place for illegal activity.</p>
+
+          <h3>9. Intellectual property</h3>
+          <p>The King James Version text is in the public domain. The bot, website, design, text, quizzes and other materials of the Service are protected by applicable law and belong to the Operator or are used with permission. We grant you a limited, revocable, non-exclusive, non-transferable right to use the Service for personal, non-commercial purposes. You may not copy, resell, redistribute or create derivative commercial products from the Service without our written permission. “DailyManna” and its logo are our project identifiers.</p>
+
+          <h3>10. Availability, changes and termination</h3>
+          <p>The Service is provided on an “as available” basis. We may add, change or discontinue features, run maintenance, or limit access to keep the Service secure and fair. We may also terminate or suspend the Service or your access for breach of these Terms or applicable law. If we permanently discontinue a paid feature before its paid period ends, we will make reasonable efforts to provide a pro-rata refund or an equivalent replacement. You can stop using the Service at any time and delete your data with <code>/delete_me</code> in the bot.</p>
+
+          <h3>11. Disclaimers and limitation of liability</h3>
+          <p>The Service is provided “as is” and “as available”. We do not guarantee uninterrupted, error-free or secure operation, or that the Service will always be available in every country. We do not exclude or limit liability that cannot be excluded or limited under applicable mandatory law, including mandatory consumer rights, liability for intent or gross negligence, or death or personal injury. To the maximum extent permitted by law, we are not liable for indirect or consequential losses, loss of profit or loss of data. Our liability for a paid feature is limited to the amount you paid for that feature, except where applicable law prohibits such a limitation.</p>
+
+          <h3>12. Privacy</h3>
+          <p>Our <a href="#privacy">Privacy Policy</a> explains what limited data we store, why, and how to delete it. You can delete your data at any time with <code>/delete_me</code> in the bot or by contacting us.</p>
+
+          <h3>13. Changes to these Terms</h3>
+          <p>We may update these Terms from time to time. The updated version is published on this page with a new “Last updated” date; material changes will be announced in the bot and may require you to accept the new version before continuing. Changes do not retroactively reduce your rights for a paid period already purchased.</p>
+
+          <h3>14. Governing law and disputes</h3>
+          <p>These Terms are governed by the laws of the Operator's country of residence. If you are a consumer, you keep the benefit of mandatory rules of the law of your country of residence. If you have a complaint, please contact us first at <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a>; we will try to resolve it within a reasonable time. Unresolved disputes may be brought before a competent court or authority.</p>
+
+          <h3>15. Contact</h3>
+          <p>For questions about these Terms, payments or the Service, contact us on Telegram: <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a>.</p>
+        </div>
+      </details>
+
       <details class="privacy-details" id="privacy">
         <summary>Privacy Policy</summary>
         <div class="privacy-body">
-          <p class="updated">Last updated: December 22, 2026</p>
-          <p>DailyManna (“we”, “us”) is a free Telegram bot for daily Bible reading and this static website. This policy explains what data the bot stores, why we store it, and the choices you have.</p>
+          <p class="updated">Last updated: December 24, 2026</p>
+          <p>DailyManna (“we”, “us”, “Operator”) is a free Telegram bot for daily Bible reading and this static website. This policy explains what data the bot stores, why we store it, and the choices you have. We are the operator (controller) of the personal data described below. Contact us on Telegram: <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a>.</p>
 
-          <h3>Data we collect</h3>
-          <p>When you start or use the DailyManna bot, we store:</p>
+          <h3>Data we store</h3>
+          <p>After you accept the Terms and Privacy Policy, we store only the minimum needed to run the Service:</p>
           <ul>
-            <li><strong>Telegram profile basics:</strong> your Telegram user ID, username, first and last name (if set) and language code.</li>
-            <li><strong>Gameplay and progress:</strong> XP, level, streak, quiz answers and quiz history, daily quests, achievements, selected time zone, Premium status and referral links.</li>
+            <li><strong>Telegram user ID:</strong> needed to send you messages, save your progress and process purchases. It does not include your Telegram name or username.</li>
+            <li><strong>Chosen nickname:</strong> if you set one. It is shown in your private profile and, only if you opt in, on the public leaderboard.</li>
+            <li><strong>Gameplay and progress:</strong> XP, level, streak, streak freezes, daily quests, achievements, quiz sessions and quiz history, selected time zone, Premium status and referral links.</li>
             <li><strong>First-entry source:</strong> how you first opened the bot (directly, through a referral link, from the community group or from a campaign link).</li>
-            <li><strong>Payment records:</strong> the product purchased, the price in Telegram Stars and the Telegram charge ID. Payments are processed by Telegram; we never receive or store card or bank details.</li>
-            <li><strong>Usage events:</strong> actions such as starting the bot, reading a verse, starting a quiz, viewing Premium or opening checkout, used to understand how the bot is used and to improve it.</li>
-            <li><strong>Group data:</strong> when the bot is added to a Telegram group, we store the group's chat ID, title and invite link so we can publish the daily verse there.</li>
+            <li><strong>Payment records:</strong> the product purchased, the price in Telegram Stars, the Telegram charge ID and the date. Payments are processed by Telegram; we never receive or store card or bank details.</li>
+            <li><strong>Consent record:</strong> the date and version of the Terms and Privacy Policy you accepted.</li>
+            <li><strong>Leaderboard opt-in:</strong> whether you chose to be shown publicly and the nickname you chose for that.</li>
+            <li><strong>Recent usage events:</strong> actions such as starting the bot, reading a verse, starting a quiz, viewing Premium or opening checkout. They are used to understand and improve the Service and are deleted after 90 days.</li>
+            <li><strong>Group metadata:</strong> when the bot is added to a Telegram group, we store the group's chat ID, title and invite link so we can publish the daily verse there. This is group-level information, not a list of members.</li>
           </ul>
-          <p>We do not collect your contacts, precise location, or the content of your private conversations with other people.</p>
+          <p><strong>What we do not store:</strong> your Telegram username, first or last name, language code, last-seen timestamps or group membership status. Group membership is checked live through the Telegram API each time you open your profile or press the check button, and the result is not saved. We do not collect your contacts, precise location, private message contents or the content of your conversations with other people.</p>
+
+          <h3>Public leaderboard</h3>
+          <p>The leaderboard is opt-in. By default you are not shown there. If you join it, you send the nickname you want to appear under, and only that nickname is shown. Your Telegram name, username and user ID are never displayed on the leaderboard. You can hide yourself at any time from the leaderboard screen.</p>
 
           <h3>How we use data</h3>
           <ul>
-            <li>Provide the bot: show your progress, streaks, quizzes, achievements and leaderboard position.</li>
+            <li>Provide the bot: show your progress, streaks, quizzes, achievements and rank.</li>
             <li>Process and activate Premium purchases made with Telegram Stars.</li>
             <li>Understand how features are used and improve the product through aggregate reports.</li>
-            <li>Prevent abuse and keep the service secure.</li>
+            <li>Show you on the public leaderboard only if you opt in.</li>
+            <li>Prevent abuse and keep the Service secure.</li>
             <li>Respond to your requests and comply with legal obligations.</li>
           </ul>
 
           <h3>Legal bases</h3>
-          <p>Where the GDPR applies, we rely on the performance of a contract (providing the bot you asked to use), our legitimate interests in improving and securing the service, and consent where required. Payment processing is necessary to provide Premium features.</p>
+          <p>Where the GDPR, UK GDPR or similar laws apply, we rely on the performance of a contract (providing the bot you asked to use), our legitimate interests in improving and securing the Service, compliance with legal obligations, and consent where required (for example, for the public leaderboard and optional analytics). Where other applicable data protection laws apply, we process data to perform the contract with you, with your consent, and as required by law. You can withdraw consent at any time by deleting your data with <code>/delete_me</code> or contacting us; this will not affect processing that already took place.</p>
 
           <h3>Sharing</h3>
           <p>We do not sell your data and we do not show ads. We share data only with:</p>
           <ul>
             <li><strong>Telegram</strong> — the bot runs on the Telegram platform, and payments are processed through Telegram Stars.</li>
-            <li><strong>Our hosting provider</strong> — to store the bot's database and run the service.</li>
+            <li><strong>Our hosting provider</strong> — to store the bot's database and run the Service.</li>
             <li><strong>Authorities</strong> — if required by applicable law.</li>
           </ul>
-          <p>This website is static. It does not set cookies, does not use analytics or tracking pixels, and does not load third-party fonts or scripts. Links to <code>t.me</code> open the Telegram app or website, which is governed by Telegram's own privacy policy.</p>
+          <p>This website is static. It does not set cookies, does not use analytics or tracking pixels, and does not load third-party fonts or scripts. The only inline script opens the legal sections when you follow a link to them and does not collect any data. Links to <code>t.me</code> open the Telegram app or website, which is governed by Telegram's own privacy policy.</p>
 
           <h3>Retention and deletion</h3>
-          <p>We keep your data for as long as you use the bot. You can ask us to delete your data at any time by contacting us through the details below; we will delete or anonymize it within 30 days unless we are required to retain payment records by law.</p>
+          <p>We keep your account data for as long as you use the bot. Usage events are kept for up to 90 days, temporary quiz sessions for up to 2 days, and quiz history for up to 180 days. Payment records are kept for accounting and tax purposes for up to 5 years or as required by law, but after deletion they are no longer linked to your Telegram account. You can delete your data at any time with <code>/delete_me</code> in the bot or by contacting us. We will delete or anonymize your data within 30 days, except for records we are required to retain by law.</p>
 
           <h3>Security</h3>
           <p>We use reasonable technical measures to protect stored data, including restricting access to the server and database. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
 
           <h3>Your rights</h3>
-          <p>Depending on where you live, you may have the right to access, correct, delete, export or restrict the processing of your personal data, to object to processing, to withdraw consent, and to lodge a complaint with your local data protection authority. To exercise these rights, contact us.</p>
+          <p>Depending on where you live, you may have the right to access, correct, delete, export or restrict the processing of your personal data, to object to processing, to withdraw consent, and to lodge a complaint with your local data protection authority. To exercise these rights, use <code>/delete_me</code> in the bot or contact us at <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a>.</p>
 
           <h3>Children</h3>
-          <p>The bot is not directed to children under 13 (or a higher minimum age where required by local law). If you believe a child has used the bot, contact us and we will delete the data.</p>
+          <p>The Service is intended for people aged 13 or older and is not directed to children under 13 (or a higher minimum age where required by local law). We do not knowingly collect personal data from children under 13. If you are under 18, you may purchase paid features only with the consent of a parent or legal guardian. If you believe a child has used the bot, contact us and we will delete the data.</p>
 
           <h3>Changes to this policy</h3>
-          <p>We may update this policy from time to time. The date at the top shows when it was last revised. Material changes will be announced in the bot or on this page.</p>
+          <p>We may update this policy from time to time. The date at the top shows when it was last revised. Material changes will be announced in the bot or on this page, and we may ask you to accept the updated policy before continuing.</p>
 
           <h3>Contact</h3>
           <p>For privacy questions or requests, contact us on Telegram: <a href="https://t.me/DManna_bot" rel="noopener">@DManna_bot</a>.</p>
@@ -2062,5 +2158,20 @@ p:last-child {
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      function openHash() {
+        var id = (window.location.hash || "").slice(1);
+        if (!id) return;
+        var el = document.getElementById(id);
+        if (el && el.tagName === "DETAILS") {
+          el.open = true;
+          el.scrollIntoView();
+        }
+      }
+      window.addEventListener("hashchange", openHash);
+      openHash();
+    })();
+  </script>
 </body>
 </html>
